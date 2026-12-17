@@ -14598,6 +14598,66 @@
       "time": "2026-12-17T15:30:31.572586",
       "ip": "153.79.169.13",
       "country": "DE"
+    },
+    "bauhinia01.abzoones.xyz:36401:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.720790",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36106:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.720880",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36306:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.720980",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36206:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.832695",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36201:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.721162",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36116:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.800464",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36601:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.795012",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36701:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.795107",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36501:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.833988",
+      "ip": "103.224.182.250",
+      "country": "US"
+    },
+    "bauhinia01.abzoones.xyz:36301:TROJAN": {
+      "status": "dead",
+      "time": "2026-12-17T20:10:33.839864",
+      "ip": "103.224.182.250",
+      "country": "US"
     }
   }
 }
